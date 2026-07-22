@@ -152,6 +152,3 @@ During the implementation of LoopChat, I focused on resolving real-world full-st
 I built this project to demonstrate clean code architecture, secure communications, and robust full-stack engineering principles. If you're a recruiter seeking a dedicated SDE who loves solving database optimization and concurrency problems, feel free to connect!
 
 - **Developed By**: Harshitha
-- **Email**: khars@example.com *(Replace with your actual contact)*
-- **GitHub**: [github.com/harshitha](https://github.com/harshitha)
-- **LinkedIn**: [linkedin.com/in/harshitha](https://linkedin.com/in/harshitha)
