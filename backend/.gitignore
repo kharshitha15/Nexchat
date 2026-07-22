@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# Local/real environment files containing secrets
+.env
+.env.local
+
+# Local properties files overlays
+**/src/main/resources/application-local.properties
+**/src/main/resources/application-local.yml
+**/src/main/resources/application-local.yaml
+
+# IDE configurations
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Log files
+*.log

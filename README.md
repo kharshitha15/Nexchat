@@ -104,6 +104,23 @@ LoopChat is a high-performance, real-time messaging application designed with a 
 
 ## 🚀 Installation & Local Running Guide
 
+### 🐳 Quick Start with Docker (Recommended)
+You can spin up the entire application (MySQL database, Spring Boot backend, and React Vite frontend) in seconds using Docker Compose:
+
+1. Copy the template environment file to `.env` at the root of the project:
+   ```bash
+   cp .env.example .env
+   ```
+2. Build and start the containers:
+   ```bash
+   docker compose up --build
+   ```
+3. Open `http://localhost` in your browser.
+
+---
+
+### 💻 Manual Development Setup
+
 ### 1. Database Configuration
 Ensure MySQL is running. Open your MySQL client and create the database:
 ```sql
@@ -144,6 +161,13 @@ During the implementation of LoopChat, I focused on resolving real-world full-st
 - **Message Encryption**: Integrating end-to-end encryption (E2EE) using the Double Ratchet Algorithm.
 - **Message Search**: Adding indexing on message contents via Elasticsearch to query historical threads instantly.
 - **Call Channels**: Building group WebRTC signaling servers to support voice and video call channels.
+
+---
+
+## ⚠️ Known Limitations & Next Steps
+- **No Automated CI/CD Pipeline**: Testing and packaging are fully automated locally via Maven; a CI pipeline (e.g., GitHub Actions) is a planned upgrade.
+- **No Rate Limiting**: Authentication endpoints and message controls do not yet restrict API request bursts.
+- **No End-to-End Encryption (E2EE)**: Payloads are secured in transit (SSL/TLS) and at rest, but end-to-end user-side message key handshakes are not implemented.
 
 ---
 
