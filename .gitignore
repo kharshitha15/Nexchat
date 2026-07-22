@@ -1,0 +1,26 @@
+# Compiled ZIP file
+chat_app_project.zip
+
+# Staging
+staging/
+
+# Backend Build and Dependencies
+backend/target/
+backend/.maven/
+backend/.mvn/
+backend/*.log
+backend/uploads/
+
+# Frontend Build and Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/*.log
+
+# IDE Configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
