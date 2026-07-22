@@ -4,6 +4,10 @@ chat_app_project.zip
 # Staging
 staging/
 
+# Local Environment Variables
+.env
+.env.local
+
 # Backend Build and Dependencies
 backend/target/
 backend/.maven/
